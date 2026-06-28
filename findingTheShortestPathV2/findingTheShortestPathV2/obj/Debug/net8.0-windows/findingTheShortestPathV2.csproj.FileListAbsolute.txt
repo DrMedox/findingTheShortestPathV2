@@ -1,0 +1,17 @@
+C:\Users\User\source\repos\findingTheShortestPathV2\findingTheShortestPathV2\bin\Debug\net8.0-windows\findingTheShortestPathV2.exe
+C:\Users\User\source\repos\findingTheShortestPathV2\findingTheShortestPathV2\bin\Debug\net8.0-windows\findingTheShortestPathV2.deps.json
+C:\Users\User\source\repos\findingTheShortestPathV2\findingTheShortestPathV2\bin\Debug\net8.0-windows\findingTheShortestPathV2.runtimeconfig.json
+C:\Users\User\source\repos\findingTheShortestPathV2\findingTheShortestPathV2\bin\Debug\net8.0-windows\findingTheShortestPathV2.dll
+C:\Users\User\source\repos\findingTheShortestPathV2\findingTheShortestPathV2\bin\Debug\net8.0-windows\findingTheShortestPathV2.pdb
+C:\Users\User\source\repos\findingTheShortestPathV2\findingTheShortestPathV2\obj\Debug\net8.0-windows\findingTheShortestPathV2.Form1.resources
+C:\Users\User\source\repos\findingTheShortestPathV2\findingTheShortestPathV2\obj\Debug\net8.0-windows\findingTheShortestPathV2.csproj.GenerateResource.cache
+C:\Users\User\source\repos\findingTheShortestPathV2\findingTheShortestPathV2\obj\Debug\net8.0-windows\findingTheShortestPathV2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\findingTheShortestPathV2\findingTheShortestPathV2\obj\Debug\net8.0-windows\findingTheShortestPathV2.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\findingTheShortestPathV2\findingTheShortestPathV2\obj\Debug\net8.0-windows\findingTheShortestPathV2.AssemblyInfo.cs
+C:\Users\User\source\repos\findingTheShortestPathV2\findingTheShortestPathV2\obj\Debug\net8.0-windows\findingTheShortestPathV2.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\findingTheShortestPathV2\findingTheShortestPathV2\obj\Debug\net8.0-windows\findingTheShortestPathV2.dll
+C:\Users\User\source\repos\findingTheShortestPathV2\findingTheShortestPathV2\obj\Debug\net8.0-windows\refint\findingTheShortestPathV2.dll
+C:\Users\User\source\repos\findingTheShortestPathV2\findingTheShortestPathV2\obj\Debug\net8.0-windows\findingTheShortestPathV2.pdb
+C:\Users\User\source\repos\findingTheShortestPathV2\findingTheShortestPathV2\obj\Debug\net8.0-windows\findingTheShortestPathV2.genruntimeconfig.cache
+C:\Users\User\source\repos\findingTheShortestPathV2\findingTheShortestPathV2\obj\Debug\net8.0-windows\ref\findingTheShortestPathV2.dll
+C:\Users\User\source\repos\findingTheShortestPathV2\findingTheShortestPathV2\obj\Debug\net8.0-windows\findingTheShortestPastV2.MainForm.resources

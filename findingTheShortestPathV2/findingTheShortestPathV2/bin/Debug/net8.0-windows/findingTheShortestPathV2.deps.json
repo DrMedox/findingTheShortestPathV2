@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "findingTheShortestPathV2/1.0.0": {
+        "runtime": {
+          "findingTheShortestPathV2.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "findingTheShortestPathV2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
